@@ -7,9 +7,9 @@ The project automatically fetches the daily puzzle, encodes it as a Boolean sati
 ---
 ## Usage
 - Clone the repository and install `uv`
-- Run `uv init` and `uv sync`
+- Run `uv sync`
 - Change `PUZZLE_ENDPOINT` to the puzzle you want solved, for example, `""https://dailyakari.com/dailypuzzle?tz_offset=360"`
-- Run `python main.py`
+- Run `uv run python main.py`
 - See the results!
 
 ---
