@@ -4,4 +4,7 @@ version = "0.1.0"
 description = "Queries the Daily Akari Puzzle HTTP Endpoint and uses a SAT Solver to solve"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+  "python-sat",
+  "requests"
+]
